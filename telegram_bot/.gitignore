@@ -1,0 +1,6 @@
+# never commit the bot token or any local secrets
+.env
+*.env
+
+# discovered groups are personal data; keep the committed file empty
+groups.local.json
